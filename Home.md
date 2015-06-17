@@ -13,4 +13,7 @@ multi view:
 
 custom font:
  use font from included font.png or use your defined one in x-bitmap C header form
+
+starfield:
+ a classic _retro_ demo, animate playground
 </pre>
